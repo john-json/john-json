@@ -79,18 +79,7 @@ Currently working on:
 
 <img src="https://github-readme-stats.vercel.app/api?username=john-json&show_icons=true&theme=transparent&hide_border=true&title_color=ebebf0&text_color=8e8e93&icon_color=6e6e73&count_private=true&hide_rank=false" height="140"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=john-json&theme=transparent&hide_border=true&stroke=1c1c1e&ring=6e6e73&fire=ebebf0&currStreakLabel=ebebf0&sideLabels=8e8e93&dates=6e6e73&currStreakNum=ebebf0&sideNums=ebebf0" height="140"/>
-
 </div>
 
 <br/>
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=john-json&theme=react-dark&hide_border=true&bg_color=00000000&color=8e8e93&line=6e6e73&point=ebebf0&area=true&area_color=6e6e73" width="90%"/>
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:0d0d0d&height=80&section=footer" width="100%"/>
-</div>
