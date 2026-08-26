@@ -6,10 +6,6 @@
 
 <div text-align="center">
 
-```                                                   
-```
-
-
 **macOS Developer · UI/UX Designer · System Customization**
 
 `Nürnberg, DE` &nbsp;·&nbsp; `Swift / SwiftUI` &nbsp;·&nbsp; `Available for work`
