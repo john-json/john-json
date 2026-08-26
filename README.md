@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:252525 ,100:1a1a2e&height=120&section=header&text=&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Hello.&reversal=true&desc=I%20am%20John&descSize=-7" width="100%"/>
 
 </div>
 
