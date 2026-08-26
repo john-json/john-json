@@ -77,9 +77,10 @@ Currently working on:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=john-json&show_icons=true&theme=transparent&hide_border=true&title_color=ebebf0&text_color=8e8e93&icon_color=6e6e73&count_private=true&hide_rank=false" height="140"/>
+
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=john-json&theme=transparent&hide_border=true&stroke=1c1c1e&ring=6e6e73&fire=ebebf0&currStreakLabel=ebebf0&sideLabels=8e8e93&dates=6e6e73&currStreakNum=ebebf0&sideNums=ebebf0" height="140"/>
 
 </div>
 
 <br/>
-
