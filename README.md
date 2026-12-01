@@ -8,7 +8,7 @@
 
 **macOS Developer · UI/UX Designer · System Customization**
 
-`Nürnberg, DE` &nbsp;·&nbsp; `Swift / SwiftUI` &nbsp;·&nbsp; `Available for work`
+`Nürnberg, DE` &nbsp;·&nbsp; `Front-end developer` &nbsp;·&nbsp; `Available for work`
 
 <br/>
 
